@@ -1,3 +1,5 @@
+# (ES)
+
 # 🎵 Assistant for Musical Interval Training
 
 Una herramienta interactiva construida en **Purr Data** diseñada para facilitar el estudio, la identificación y el entrenamiento auditivo de intervalos musicales mediante procesamiento en tiempo real.
@@ -30,3 +32,38 @@ Este patch de Purr Data opera como una calculadora y guía interactiva de interv
 ## 💻 Requisitos del Sistema
 
 * **Purr Data** (Pd-l2ork v2.x o superior)
+
+# (EN)
+
+# 🎵 Musical Interval Training Assistant
+
+An interactive tool built in **Purr Data** designed to facilitate the study, identification, and ear training of musical intervals through real-time processing.
+
+---
+
+## 📌 Overview
+
+This Purr Data patch functions as an interactive musical interval calculator and practice assistant. By selecting a reference note (root note), the system dynamically computes the corresponding intervallic relationships, generating MIDI note numbers automatically and enabling quick visualization and acoustic verification.
+
+---
+
+## 🛠️ Key Features
+
+* **Dynamic Root Selection:** Set the origin note to establish the key center or tonic for analysis.
+* **MIDI Code Computation:** Instant visualization of MIDI values associated with each interval derived from the root note.
+* **Real-time Recalculation:** Changing the root note updates the entire interval matrix dynamically.
+* **Direct Interaction & Highlighting:** Trigger or select intervals by directly clicking on the MIDI value or note name.
+
+---
+
+## 🚀 How to Use
+
+1. **Select the Root Note:** Choose the starting note to serve as the baseline for interval calculation.
+2. **Inspect the Intervals:** View the generated MIDI codes and corresponding note names across the patch matrix.
+3. **Interact with the Patch:** Click on any MIDI number or note name to highlight, preview, or audition the note during practice.
+
+---
+
+## 💻 System Requirements
+
+* **Purr Data** (Pd-l2ork v2.x or higher)
